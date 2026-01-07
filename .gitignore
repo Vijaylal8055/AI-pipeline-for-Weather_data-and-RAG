@@ -1,0 +1,10 @@
+# Virtual environments
+Lib/
+Scripts/
+Include/
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
