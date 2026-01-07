@@ -1,13 +1,31 @@
 # Virtual environments
-Lib/
-Scripts/
-Include/
-vijaylal/
 venv/
+env/
+.venv/
+ENV/
+vijaylal/          # If this is your venv folder
 
-# Secrets
-.env
-
-# Python cache
+# Python installed packages (site-packages, etc.)
+Lib/
+lib/
+site-packages/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Other common Python ignores
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
